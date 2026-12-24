@@ -1,0 +1,8 @@
+# build outputs
+build/
+dist/
+__pycache__/
+*.pyc
+# installer output (use GitHub Releases for binaries)
+installer/
+*.exe
